@@ -1,0 +1,53 @@
+
+=========================================================
+syntax of class -->
+public class <class-name>{
+
+
+}
+
+public -> access modifier
+class -> keyword
+<class-name> -> Any name but dont have integer
+
+=========================================================
+syntax of Variable -->
+
+public class <class-name>{
+
+ public int age = 25;
+ 
+}
+
+public -> access modifier
+class -> keyword
+<class-name> -> Any name but dont have integer
+int -> datatype 
+age -> <variable-name>
+
+=========================================================
+syntax of Method -->
+
+public class Calculator{
+
+ 
+ public void doAddition(){
+ 
+ // Addition code here
+ 
+ 
+ 
+ }
+}
+============================================================
+
+
+public -> access modifier
+class -> keyword
+<class-name> -> Any name but dont have integer
+int -> datatype 
+age -> <variable-name>
+void -> return type
+doAddition -> <Method Name>
+() -> parenthesis
+
